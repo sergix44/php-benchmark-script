@@ -132,7 +132,7 @@ $benchmarks = [
             rtrim($string);
             sha1($string);
             soundex($string);
-            str_getcsv($string);
+            str_getcsv($string, ',', '"', '\\');
             str_ireplace('fox', 'cat', $string);
             str_pad($string, 50);
             str_repeat($string, 10);
